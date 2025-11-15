@@ -1,0 +1,193 @@
+@prefix schema: <http://schema.org/> .
+@prefix : <http://example.org/movies/> .
+
+# --- USA ---
+:movie1 a schema:Movie ;
+    schema:name "Inception" ;
+    schema:genre "Science Fiction" ;
+    schema:countryOfOrigin "USA" ;
+    schema:datePublished "2010" .
+
+:movie2 a schema:Movie ;
+    schema:name "Interstellar" ;
+    schema:genre "Science Fiction" ;
+    schema:countryOfOrigin "USA" ;
+    schema:datePublished "2014" .
+
+:movie3 a schema:Movie ;
+    schema:name "The Dark Knight" ;
+    schema:genre "Action" ;
+    schema:countryOfOrigin "USA" ;
+    schema:datePublished "2008" .
+
+:movie4 a schema:Movie ;
+    schema:name "Titanic" ;
+    schema:genre "Romance" ;
+    schema:countryOfOrigin "USA" ;
+    schema:datePublished "1997" .
+
+:movie5 a schema:Movie ;
+    schema:name "Avatar" ;
+    schema:genre "Science Fiction" ;
+    schema:countryOfOrigin "USA" ;
+    schema:datePublished "2009" .
+
+# --- India ---
+:movie6 a schema:Movie ;
+    schema:name "3 Idiots" ;
+    schema:genre "Comedy" ;
+    schema:countryOfOrigin "India" ;
+    schema:datePublished "2009" .
+
+:movie7 a schema:Movie ;
+    schema:name "Dangal" ;
+    schema:genre "Biography" ;
+    schema:countryOfOrigin "India" ;
+    schema:datePublished "2016" .
+
+:movie8 a schema:Movie ;
+    schema:name "RRR" ;
+    schema:genre "Action" ;
+    schema:countryOfOrigin "India" ;
+    schema:datePublished "2022" .
+
+:movie9 a schema:Movie ;
+    schema:name "Bahubali: The Beginning" ;
+    schema:genre "Fantasy" ;
+    schema:countryOfOrigin "India" ;
+    schema:datePublished "2015" .
+
+:movie10 a schema:Movie ;
+    schema:name "Lagaan" ;
+    schema:genre "Drama" ;
+    schema:countryOfOrigin "India" ;
+    schema:datePublished "2001" .
+
+# --- Japan ---
+:movie11 a schema:Movie ;
+    schema:name "Spirited Away" ;
+    schema:genre "Animation" ;
+    schema:countryOfOrigin "Japan" ;
+    schema:datePublished "2001" .
+
+:movie12 a schema:Movie ;
+    schema:name "Your Name" ;
+    schema:genre "Romance" ;
+    schema:countryOfOrigin "Japan" ;
+    schema:datePublished "2016" .
+
+:movie13 a schema:Movie ;
+    schema:name "Akira" ;
+    schema:genre "Science Fiction" ;
+    schema:countryOfOrigin "Japan" ;
+    schema:datePublished "1988" .
+
+# --- South Korea ---
+:movie14 a schema:Movie ;
+    schema:name "Parasite" ;
+    schema:genre "Thriller" ;
+    schema:countryOfOrigin "South Korea" ;
+    schema:datePublished "2019" .
+
+:movie15 a schema:Movie ;
+    schema:name "Train to Busan" ;
+    schema:genre "Horror" ;
+    schema:countryOfOrigin "South Korea" ;
+    schema:datePublished "2016" .
+
+# --- UK ---
+:movie16 a schema:Movie ;
+    schema:name "Slumdog Millionaire" ;
+    schema:genre "Drama" ;
+    schema:countryOfOrigin "UK" ;
+    schema:datePublished "2008" .
+
+:movie17 a schema:Movie ;
+    schema:name "The Imitation Game" ;
+    schema:genre "Biography" ;
+    schema:countryOfOrigin "UK" ;
+    schema:datePublished "2014" .
+
+:movie18 a schema:Movie ;
+    schema:name "Skyfall" ;
+    schema:genre "Action" ;
+    schema:countryOfOrigin "UK" ;
+    schema:datePublished "2012" .
+
+# --- France ---
+:movie19 a schema:Movie ;
+    schema:name "Amélie" ;
+    schema:genre "Romance" ;
+    schema:countryOfOrigin "France" ;
+    schema:datePublished "2001" .
+
+:movie20 a schema:Movie ;
+    schema:name "The Intouchables" ;
+    schema:genre "Drama" ;
+    schema:countryOfOrigin "France" ;
+    schema:datePublished "2011" .
+
+# --- Germany ---
+:movie21 a schema:Movie ;
+    schema:name "Run Lola Run" ;
+    schema:genre "Thriller" ;
+    schema:countryOfOrigin "Germany" ;
+    schema:datePublished "1998" .
+
+:movie22 a schema:Movie ;
+    schema:name "Downfall" ;
+    schema:genre "History" ;
+    schema:countryOfOrigin "Germany" ;
+    schema:datePublished "2004" .
+
+# --- China ---
+:movie23 a schema:Movie ;
+    schema:name "Hero" ;
+    schema:genre "Action" ;
+    schema:countryOfOrigin "China" ;
+    schema:datePublished "2002" .
+
+:movie24 a schema:Movie ;
+    schema:name "Crouching Tiger, Hidden Dragon" ;
+    schema:genre "Fantasy" ;
+    schema:countryOfOrigin "China" ;
+    schema:datePublished "2000" .
+
+# --- Australia ---
+:movie25 a schema:Movie ;
+    schema:name "Mad Max: Fury Road" ;
+    schema:genre "Action" ;
+    schema:countryOfOrigin "Australia" ;
+    schema:datePublished "2015" .
+
+:movie26 a schema:Movie ;
+    schema:name "The Great Gatsby" ;
+    schema:genre "Drama" ;
+    schema:countryOfOrigin "Australia" ;
+    schema:datePublished "2013" .
+
+# --- Canada ---
+:movie27 a schema:Movie ;
+    schema:name "Arrival" ;
+    schema:genre "Science Fiction" ;
+    schema:countryOfOrigin "Canada" ;
+    schema:datePublished "2016" .
+
+:movie28 a schema:Movie ;
+    schema:name "Room" ;
+    schema:genre "Drama" ;
+    schema:countryOfOrigin "Canada" ;
+    schema:datePublished "2015" .
+
+# --- Italy ---
+:movie29 a schema:Movie ;
+    schema:name "Life is Beautiful" ;
+    schema:genre "Drama" ;
+    schema:countryOfOrigin "Italy" ;
+    schema:datePublished "1997" .
+
+:movie30 a schema:Movie ;
+    schema:name "The Great Beauty" ;
+    schema:genre "Art" ;
+    schema:countryOfOrigin "Italy" ;
+    schema:datePublished "2013" .
